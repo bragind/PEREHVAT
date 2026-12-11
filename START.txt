@@ -1,0 +1,28 @@
+ПЕРЕХВАТ / PEREHVAT — offline version
+=====================================
+
+RU: Откройте файл index.html двойным кликом в любом современном браузере
+    (Chrome, Edge, Firefox, Яндекс.Браузер). Интернет не нужен.
+    Прогресс и настройки сохраняются автоматически (localStorage браузера).
+
+EN: Double-click index.html to open it in any modern browser
+    (Chrome, Edge, Firefox). No internet needed.
+    Progress and settings are saved automatically (browser localStorage).
+
+Если двойной клик не сработал / If the double-click does not work,
+serve the folder as a local site — any of these ways:
+
+1) Python installed:
+     cd /d E:\path\to\perehvat-offline
+     python -m http.server 8000
+   then open http://localhost:8000
+
+2) Node.js installed:
+     npx serve .        # inside the perehvat-offline folder
+
+3) VS Code: Live Server extension -> "Open with Live Server".
+
+All operations, agencies, satellites and data are fictional. The simulator
+is built for training purposes and does not connect to real radio equipment.
+Все операции и данные вымышлены. Симулятор учебный и не подключается
+к реальному радиооборудованию.
