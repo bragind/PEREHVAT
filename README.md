@@ -1,4 +1,4 @@
-# PEREHVAT (ПЕРЕХВАТ)
+# PEREHVAT
 
 **An 8-bit style SIGINT radio-monitoring station simulator. Bilingual UI: Russian / English.**
 
